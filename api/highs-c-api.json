@@ -129,6 +129,7 @@
       "kHighsCallbackMipDefineLazyConstraints": "This callback type is inert in the bundled HiGHS version.",
       "kHighsCallbackQpFirstFeasiblePoint": "The callback bridge does not marshal QP callback payloads.",
       "kHighsCallbackQpInterrupt": "The callback bridge does not marshal QP callback payloads.",
+      "kHighsCallbackPdlpInterrupt": "PDLP interrupt callbacks are not exposed to JavaScript yet.",
       "kHighsHessianOracleCallTypeMin": "The Hessian oracle callback is not exposed.",
       "kHighsHessianOracleCallTypeEntry": "The Hessian oracle callback is not exposed.",
       "kHighsHessianOracleCallTypeColumn": "The Hessian oracle callback is not exposed.",
@@ -312,7 +313,7 @@
       "family": "scheduler",
       "exposure": "excluded",
       "wasmExport": false,
-      "functions": ["Highs_resetThreadScheduler"],
+      "functions": ["Highs_resetThreadScheduler", "Highs_getThreadSchedulerNumThreads"],
       "reason": "The JavaScript build is single-threaded; exposing scheduler control adds undefined-behavior risk and no useful capability."
     },
     {
@@ -411,6 +412,7 @@
     "Highs_setCallbackSparseSolution": {"rawName": null, "js": ["CallbackControl.setSparseSolution"]},
     "Highs_repairCallbackSolution": {"rawName": null, "js": ["CallbackControl.repairSolution"]},
     "Highs_resetThreadScheduler": {"rawName": null, "returnPolicy": "not-exposed", "js": []},
+    "Highs_getThreadSchedulerNumThreads": {"rawName": null, "returnPolicy": "not-exposed", "js": []},
     "Highs_passHessianOracle": {"rawName": null, "returnPolicy": "not-exposed", "js": []},
     "Highs_checkHessianOracle": {"rawName": null, "returnPolicy": "not-exposed", "js": []},
     "Highs_initializeExtras": {"rawName": null, "returnPolicy": "not-exposed", "js": []}
