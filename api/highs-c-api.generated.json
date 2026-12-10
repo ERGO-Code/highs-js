@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "generatedFrom": "HiGHS/highs/interfaces/highs_c_api.h",
   "deprecatedFunctionsIncluded": false,
-  "functionCount": 155,
-  "constantCount": 114,
+  "functionCount": 156,
+  "constantCount": 115,
   "constants": [
     {
       "cName": "kHighsMaximumStringLength",
@@ -379,6 +379,11 @@
       "cName": "kHighsCallbackQpInterrupt",
       "value": 11,
       "jsName": "kHighsCallbackQpInterrupt"
+    },
+    {
+      "cName": "kHighsCallbackPdlpInterrupt",
+      "value": 12,
+      "jsName": "kHighsCallbackPdlpInterrupt"
     },
     {
       "cName": "kHighsIisStrategyLight",
@@ -3949,6 +3954,19 @@
         "const HighsInt blocking"
       ],
       "signature": "void Highs_resetThreadScheduler(const HighsInt blocking)",
+      "family": "scheduler",
+      "exposure": "excluded",
+      "rawName": null,
+      "js": [],
+      "wasmExport": false,
+      "returnPolicy": "not-exposed",
+      "arrayPolicy": "copy-detached"
+    },
+    {
+      "cName": "Highs_getThreadSchedulerNumThreads",
+      "returnType": "HighsInt",
+      "parameters": [],
+      "signature": "HighsInt Highs_getThreadSchedulerNumThreads()",
       "family": "scheduler",
       "exposure": "excluded",
       "rawName": null,

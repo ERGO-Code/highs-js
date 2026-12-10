@@ -24,7 +24,9 @@ cd "$root/build"
 	-DFAST_BUILD=OFF \
 	-DBUILD_SHARED_LIBS=OFF \
 	-DHIGHSINT64=OFF \
-	-DHIGHS_NO_DEFAULT_THREADS=ON
+	-DHIGHS_NO_DEFAULT_THREADS=ON \
+	-DEMSCRIPTEN_SYSTEM_PROCESSOR=wasm32
+	# Emscripten reports x86 by default, which makes HiGHS >=1.16.1 add -msse2 (rejected by emcc).
 
 # Run emmake with the normal make to generate wasm object files.
 # Skip when HIGHS_SKIP_MAKE=1 (set by CI when .a archives are cache-hit).
