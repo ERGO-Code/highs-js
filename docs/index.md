@@ -27,7 +27,7 @@ fits the workload.
   at a time, with an exact result mapping and parity harness.
 - [JavaScript-to-C API mapping](c-api-mapping/): the native function behind
   each JavaScript operation and deliberate exclusions.
-- [Canonical TypeScript declaration](https://github.com/lovasoa/highs-js/blob/main/types.d.ts):
+- [Canonical TypeScript declaration](https://github.com/ERGO-Code/highs-js/blob/main/types.d.ts):
   every method signature, overload, callback event, and result type.
 
 All solver calls are synchronous after the asynchronous loader resolves. Use a
@@ -39,4 +39,4 @@ disposed.
 
 - [Compatibility demo]({{ '/' | relative_url }})
 - [Persistent API Worker demo]({{ '/extended/' | relative_url }})
-- [Source and issue tracker](https://github.com/lovasoa/highs-js)
+- [Source and issue tracker](https://github.com/ERGO-Code/highs-js)

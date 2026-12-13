@@ -9,11 +9,11 @@
   "customJs": "docs/typedoc-theme.js",
   "lightHighlightTheme": "github-light-high-contrast",
   "darkHighlightTheme": "github-light-high-contrast",
-  "hostedBaseUrl": "https://lovasoa.github.io/highs-js/docs/",
+  "hostedBaseUrl": "https://ERGO-Code.github.io/highs-js/docs/",
   "navigationLinks": {
-    "Demo": "https://lovasoa.github.io/highs-js/",
+    "Demo": "https://ERGO-Code.github.io/highs-js/",
     "npm": "https://www.npmjs.com/package/highs",
-    "GitHub": "https://github.com/lovasoa/highs-js"
+    "GitHub": "https://github.com/ERGO-Code/highs-js"
   },
   "navigation": {
     "includeCategories": false,
