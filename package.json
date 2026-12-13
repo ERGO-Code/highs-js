@@ -33,7 +33,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lovasoa/highs-js.git"
+    "url": "git+https://github.com/ERGO-Code/highs-js.git"
   },
   "keywords": [
     "linear programming",
@@ -47,9 +47,9 @@
   "author": "Ophir LOJKINE",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/lovasoa/highs-js/issues"
+    "url": "https://github.com/ERGO-Code/highs-js/issues"
   },
-  "homepage": "https://lovasoa.github.io/highs-js/",
+  "homepage": "https://ERGO-Code.github.io/highs-js/",
   "engines": {
     "node": ">=18"
   },
