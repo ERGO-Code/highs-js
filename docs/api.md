@@ -364,7 +364,7 @@ not exposed.
 
 This guide explains the contracts shared across the extended API. The canonical
 method signatures, overloads, callback-event union, and result types are in
-[`types.d.ts`](https://github.com/lovasoa/highs-js/blob/main/types.d.ts).
+[`types.d.ts`](https://github.com/ERGO-Code/highs-js/blob/main/types.d.ts).
 For the native function behind each operation, see the
 [JavaScript-to-C mapping](../c-api-mapping/).
 

@@ -169,13 +169,13 @@ function test_options(Module) {
  * @param {import("../types").Highs} Module
  */
 function test_solve_with_output_disabled(Module) {
-  // See https://github.com/lovasoa/highs-js/issues/51
+  // See https://github.com/ERGO-Code/highs-js/issues/51
   assertDeepApprox(Module.solve(PROBLEM, { output_flag: false }), SOLUTION);
   assertDeepApprox(Module.solve(PROBLEM, { log_to_console: false }), SOLUTION);
 }
 
 async function test_print_callback() {
-  // See https://github.com/lovasoa/highs-js/issues/47
+  // See https://github.com/ERGO-Code/highs-js/issues/47
   const logs = [];
   const Module = await highs({ print: (line) => logs.push(line) });
   Module.solve(PROBLEM);
@@ -368,7 +368,7 @@ function test_infeasible(Module) {
  */
 function test_infeasible_ilp(Module) {
   const sol = Module.solve(`Maximize
-  a 
+  a
 subject to
   a >= 1
 bounds
@@ -423,7 +423,7 @@ function test_unbounded(Module) {
  * @param {import("../types").Highs} Module
  */
 function test_read_model_warning(Module) {
-  // See https://github.com/lovasoa/highs-js/issues/17
+  // See https://github.com/ERGO-Code/highs-js/issues/17
   const sol = Module.solve(`Minimize
 obj: x1
 Subject To
@@ -478,7 +478,7 @@ function test_big(Module) {
 }
 
 function test_many_solves(Module) {
-  // See https://github.com/lovasoa/highs-js/issues/10
+  // See https://github.com/ERGO-Code/highs-js/issues/10
   for (let i = 0; i < 5000; i++) {
     Module.solve(`Maximize
     a
@@ -489,7 +489,7 @@ function test_many_solves(Module) {
 }
 
 function test_exceeds_stack(Module) {
-  // See https://github.com/lovasoa/highs-js/issues/41
+  // See https://github.com/ERGO-Code/highs-js/issues/41
   const pb = fs.readFileSync(__dirname + '/exceeds_stack.lp');
   Module.solve(pb);
 }
@@ -498,7 +498,7 @@ function test_exceeds_stack(Module) {
  * @param {import("../types").Highs} Module
  */
 function test_mip_presolve_is_not_suboptimal(Module) {
-  // See https://github.com/lovasoa/highs-js/issues/53
+  // See https://github.com/ERGO-Code/highs-js/issues/53
   // HiGHS 1.14.0 presolved this to x=0, z=5 (objective 15) and reported it as
   // "Optimal". The optimum is x=4.5, z=0 (objective 9). Since the status was
   // "Optimal" either way, a caller had no way to detect the wrong answer.

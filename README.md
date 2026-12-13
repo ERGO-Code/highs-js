@@ -1,7 +1,7 @@
 # highs-js
 
 [![npm version](https://badge.fury.io/js/highs.svg)](https://www.npmjs.com/package/highs)
-[![CI status](https://github.com/lovasoa/highs-js/actions/workflows/CI.yml/badge.svg)](https://github.com/lovasoa/highs-js/actions/workflows/CI.yml)
+[![CI status](https://github.com/ERGO-Code/highs-js/actions/workflows/CI.yml/badge.svg)](https://github.com/ERGO-Code/highs-js/actions/workflows/CI.yml)
 [![package size](https://badgen.net/bundlephobia/minzip/highs)](https://bundlephobia.com/result?p=highs)
 
 Use the [HiGHS](https://highs.dev/) optimization solver from JavaScript.
@@ -221,7 +221,7 @@ convex QP.
 ## API map
 
 The table below is a compact index to the persistent API. See the
-[generated API reference](https://lovasoa.github.io/highs-js/docs/) or
+[generated API reference](https://ERGO-Code.github.io/highs-js/docs/) or
 [`types.d.ts`](./types.d.ts) for complete signatures.
 
 | Area | Representative API |
@@ -377,11 +377,11 @@ longer needed.
 
 ## Documentation and demos
 
-- [Extended API reference](https://lovasoa.github.io/highs-js/docs/)
-- [Online one-shot demo](https://lovasoa.github.io/highs-js/)
-- [Persistent API Worker demo](https://lovasoa.github.io/highs-js/extended/)
-- [Migration guide](https://lovasoa.github.io/highs-js/docs/migration/)
-- [JavaScript-to-C API mapping](https://lovasoa.github.io/highs-js/docs/c-api-mapping/)
+- [Extended API reference](https://ERGO-Code.github.io/highs-js/docs/)
+- [Online one-shot demo](https://ERGO-Code.github.io/highs-js/)
+- [Persistent API Worker demo](https://ERGO-Code.github.io/highs-js/extended/)
+- [Migration guide](https://ERGO-Code.github.io/highs-js/docs/migration/)
+- [JavaScript-to-C API mapping](https://ERGO-Code.github.io/highs-js/docs/c-api-mapping/)
 - [Canonical TypeScript declarations](./types.d.ts)
 - [Upstream HiGHS documentation](https://ergo-code.github.io/HiGHS/)
 
