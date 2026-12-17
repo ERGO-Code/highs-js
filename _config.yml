@@ -1,6 +1,6 @@
 title: highs-js
 description: HiGHS linear, mixed-integer, and quadratic optimization in JavaScript.
-url: https://lovasoa.github.io
+url: https://ERGO-Code.github.io
 baseurl: /highs-js
 markdown: kramdown
 highlighter: rouge
